@@ -1,0 +1,1 @@
+Just creating a test repository for Codecademy’s Open Source course! ^_^
